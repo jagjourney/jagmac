@@ -1,9 +1,9 @@
-# 🧹 JagMac v2.0 - Advanced Mac Cleanup Tool
+# 🧹 JagMac v0.01.00 - Advanced Mac Cleanup Tool
 
 <div align="center">
 
 ![JagMac](https://img.shields.io/badge/Platform-macOS-blue)
-![Version](https://img.shields.io/badge/version-2.0-green)
+![Version](https://img.shields.io/badge/version-0.01.00-green)
 ![License](https://img.shields.io/badge/license-MIT-orange)
 
 **A powerful, beautiful, and feature-rich macOS cleanup utility**
@@ -42,7 +42,7 @@ By using JagMac, you agree that:
 - **Detailed Logging** - Every action is logged with timestamps
 - **Category Filtering** - Browse by Browsers, Dev, Apps, System, Files, Xcode
 
-### 📊 Advanced Features (v2.0)
+### 📊 Advanced Features
 - **CSV Export** - Export cleanup reports for analysis
 - **Scheduled Cleanups** - Set automatic daily, weekly, or monthly cleanups
 - **Custom Themes** - 4 built-in themes (Dark Blue, Purple, Green, Light)
@@ -148,6 +148,8 @@ By using JagMac, you agree that:
 
    Or simply double-click `jagmac_v2.py` if executable.
 
+**Note:** You can also [download the latest release as a ZIP file](https://github.com/jagjourney/jagmac/archive/refs/heads/main.zip).
+
 ### First Use
 
 1. Click **"🔍 Scan Sizes"** to scan your Mac
@@ -228,7 +230,7 @@ Perfect for tracking space savings over time!
 
 ```
 JagMac/
-├── jagmac_v2.py          # Main application (v2.0)
+├── jagmac_v2.py          # Main application (v0.01.00)
 ├── jagmac.py             # Legacy version (v1.0)
 ├── logs/                 # Cleanup logs (auto-created)
 │   └── cleanup_*.log
@@ -237,6 +239,7 @@ JagMac/
 ├── exports/              # CSV exports (auto-created)
 │   └── cleanup_report_*.csv
 ├── README.md             # This file
+├── CHANGELOG.md          # Version history
 ├── LICENSE               # MIT License
 ├── CONTRIBUTING.md       # Contribution guidelines
 ├── PUSH_TO_GITHUB.sh     # Safe GitHub push helper
@@ -295,8 +298,9 @@ Every contribution helps us continue developing great tools!
 
 ## 📝 Changelog
 
-### v2.0 (Latest - December 2024)
-- ✨ Added 30+ cleanup categories (up from 24)
+### v0.01.00 (Latest - December 2024)
+- 🎉 **Initial public release**
+- ✨ 30+ cleanup categories
 - ✨ CSV export functionality
 - ✨ Scheduled automatic cleanups (daily/weekly/monthly)
 - ✨ Custom theme support (4 themes included)
@@ -304,24 +308,19 @@ Every contribution helps us continue developing great tools!
 - ✨ Cleanup history tracking
 - ✨ Auto-export option
 - ✨ Enhanced menu bar (File, Tools, Help)
-- 🎨 Improved UI with better organization
+- 🎨 Beautiful dark-themed GUI
 - 🎨 Color-coded category groups
 
-### v1.0 (November 2024)
-- 🎉 Initial public release
-- 24 cleanup categories
-- Basic GUI with dark theme
-- Real-time size scanning
-- Detailed logging support
-- Safe confirmation dialogs
+For complete version history, see [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
 ## 🐛 Known Issues
 
-- Scheduled cleanups require launchd configuration (automatically handled in v2.0)
+- Scheduled cleanups require launchd configuration (automatically handled by the app)
 - Some system-level cleanups may require admin password
 - Large file scans may take time on slower systems
+- First time running may require right-click → Open on macOS (Gatekeeper security)
 
 **Found a bug?** Report it on [GitHub Issues](https://github.com/jagjourney/jagmac/issues)
 

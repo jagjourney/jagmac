@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-JagMac v2.0 - Advanced Mac Cleanup Tool with GUI
+JagMac v0.01.00 - Advanced Mac Cleanup Tool with GUI
 Copyright (c) 2024 Jag Journey, LLC
 Website: https://www.jagjourney.com
 
@@ -28,7 +28,7 @@ from pathlib import Path
 class JagMacApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("JagMac v2.0 - Mac Cleanup Tool")
+        self.root.title("JagMac v0.01.00 - Mac Cleanup Tool")
         self.root.geometry("1100x750")
 
         # Set app directory
@@ -106,7 +106,7 @@ class JagMacApp:
         }
 
         self.setup_ui()
-        self.log_message("JagMac v2.0 started")
+        self.log_message("JagMac v0.01.00 started")
 
     def load_config(self):
         """Load configuration or create default"""
@@ -186,7 +186,7 @@ class JagMacApp:
 
         title_label = tk.Label(
             header_frame,
-            text="🧹 JagMac v2.0 - Advanced Cleanup Tool",
+            text="🧹 JagMac v0.01.00 - Advanced Cleanup Tool",
             font=('Helvetica', 22, 'bold'),
             fg=theme["button_primary"],
             bg=theme["header_bg"]
@@ -999,7 +999,7 @@ class JagMacApp:
     def show_about(self):
         """Show about dialog"""
         about_text = """
-JagMac v2.0 - Advanced Mac Cleanup Tool
+JagMac v0.01.00 - Advanced Mac Cleanup Tool
 
 Copyright © 2024 Jag Journey, LLC
 Website: www.jagjourney.com
