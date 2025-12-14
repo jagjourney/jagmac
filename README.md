@@ -1,10 +1,36 @@
 # 🧹 JagMac v2.0 - Advanced Mac Cleanup Tool
 
-A powerful, beautiful, and feature-rich macOS cleanup utility with an intuitive GUI. Keep your Mac clean, fast, and optimized!
+<div align="center">
 
 ![JagMac](https://img.shields.io/badge/Platform-macOS-blue)
 ![Version](https://img.shields.io/badge/version-2.0-green)
 ![License](https://img.shields.io/badge/license-MIT-orange)
+
+**A powerful, beautiful, and feature-rich macOS cleanup utility**
+
+Keep your Mac clean, fast, and optimized!
+
+[Download](https://github.com/jagjourney/jagmac/releases) • [Report Bug](https://github.com/jagjourney/jagmac/issues) • [Donate](https://jagjourney.com/donate)
+
+</div>
+
+---
+
+## ⚠️ Disclaimer
+
+**USE AT YOUR OWN RISK**
+
+This software is provided "as is" without warranty of any kind, express or implied. Jag Journey, LLC and its contributors are not responsible for any data loss, system damage, or other issues that may arise from using this software. Always backup your important data before performing cleanup operations.
+
+By using JagMac, you agree that:
+- You understand the cleanup operations being performed
+- You accept full responsibility for any consequences
+- You will not hold Jag Journey, LLC liable for any damages
+- You have read and agreed to the [LICENSE](LICENSE)
+
+**For support, please visit:** [GitHub Issues](https://github.com/jagjourney/jagmac/issues)
+
+---
 
 ## ✨ Features
 
@@ -23,45 +49,95 @@ A powerful, beautiful, and feature-rich macOS cleanup utility with an intuitive 
 - **Cleanup History** - Track all your cleanups over time
 - **Auto-Export** - Automatically export reports after cleanup
 
+---
+
 ## 🗂️ What JagMac Cleans
 
-### 🌐 Browsers (6 categories)
-- Chrome, Safari, Firefox, Brave, Edge caches
+<details>
+<summary><b>🌐 Browsers (6 categories)</b></summary>
+
+- Chrome Cache
+- Safari Cache
+- Firefox Cache
+- Brave Cache
+- Edge Cache
 - Optional browser history cleaning
 
-### 💻 Development Tools (8 categories)
-- NPM, Yarn, Pip, CocoaPods, Gradle, Composer, Maven, Cargo caches
-- Package manager cleanup
+</details>
 
-### 📱 Applications (9 categories)
-- Spotify, Discord, Slack, Teams, Zoom, Adobe, Steam, Dropbox caches
-- iOS device backups
+<details>
+<summary><b>💻 Development Tools (8 categories)</b></summary>
 
-### 🛠️ Xcode & iOS (3 categories)
-- DerivedData, Archives, Simulator data
-- Frees up HUGE amounts of space!
+- NPM Cache (Node.js)
+- Yarn Cache
+- Python Pip Cache
+- CocoaPods Cache (iOS)
+- Gradle Cache (Android)
+- Composer Cache (PHP)
+- Maven Cache (Java)
+- Cargo Cache (Rust)
 
-### 🖥️ System (6 categories)
-- User & system logs
+</details>
+
+<details>
+<summary><b>📱 Applications (9 categories)</b></summary>
+
+- Spotify Cache
+- Discord Cache
+- Slack Cache
+- Microsoft Teams Cache
+- Zoom Cache
+- Adobe Creative Cloud Cache
+- Steam Download Cache
+- Dropbox Cache
+- iOS Device Backups
+
+</details>
+
+<details>
+<summary><b>🛠️ Xcode & iOS (3 categories)</b></summary>
+
+- Xcode DerivedData
+- Xcode Archives
+- iOS Simulator Data
+
+*Can free up HUGE amounts of space!*
+
+</details>
+
+<details>
+<summary><b>🖥️ System (6 categories)</b></summary>
+
+- User Log Files
+- System Logs
 - Trash
-- QuickLook thumbnails
-- App saved states
-- Old screenshots
+- QuickLook Thumbnails
+- Application Saved States
+- Old Screenshots
 
-### 📁 Files (4 categories)
-- Old downloads (30/90 days)
-- Old desktop files
-- Large documents
+</details>
+
+<details>
+<summary><b>📁 Files (4 categories)</b></summary>
+
+- Old Downloads (30+ days)
+- Old Downloads (90+ days)
+- Old Desktop Files
+- Large Documents (100MB+)
+
+</details>
 
 **Total: 30+ cleanup categories!**
+
+---
 
 ## 🚀 Quick Start
 
 ### Installation
 
-1. **Clone the repository:**
+1. **Download JagMac:**
    ```bash
-   git clone https://github.com/yourusername/jagmac.git
+   git clone https://github.com/jagjourney/jagmac.git
    cd jagmac
    ```
 
@@ -70,29 +146,38 @@ A powerful, beautiful, and feature-rich macOS cleanup utility with an intuitive 
    python3 jagmac_v2.py
    ```
 
-Or simply double-click `jagmac_v2.py` if you've made it executable.
+   Or simply double-click `jagmac_v2.py` if executable.
 
 ### First Use
 
 1. Click **"🔍 Scan Sizes"** to scan your Mac
-2. Check the boxes for items you want to clean
-3. Click **"🧹 Clean Selected"**
-4. Confirm and watch it clean!
+2. Use filters to browse categories
+3. Check the boxes for items you want to clean
+4. Click **"🧹 Clean Selected"**
+5. Confirm and watch it clean!
+
+---
 
 ## 📸 Screenshots
 
-*Coming soon - Add screenshots of your GUI here!*
+*Coming soon - Screenshots will be added in future releases*
+
+---
 
 ## 🎨 Themes
 
 JagMac includes 4 beautiful built-in themes:
 
-- **Dark Blue** (Default) - Professional blue accent
-- **Dark Purple** - Elegant purple theme
-- **Light** - Clean light theme for daytime use
-- **Dark Green** - Nature-inspired green theme
+| Theme | Description |
+|-------|-------------|
+| **Dark Blue** (Default) | Professional blue accent theme |
+| **Dark Purple** | Elegant purple color scheme |
+| **Light** | Clean light theme for daytime use |
+| **Dark Green** | Nature-inspired green theme |
 
-Access themes via: **Tools → Customize Theme**
+**Access themes:** Tools → Customize Theme
+
+---
 
 ## 📅 Scheduling
 
@@ -101,34 +186,43 @@ Set up automatic cleanups:
 1. Go to **Tools → Schedule Cleanup**
 2. Enable automatic cleanup
 3. Choose frequency:
-   - Daily
-   - Weekly (Recommended)
-   - Monthly
+   - **Daily** - Clean every day
+   - **Weekly** (Recommended) - Clean once per week
+   - **Monthly** - Clean once per month
 
-JagMac will run cleanups automatically in the background!
+JagMac will run cleanups automatically in the background using macOS launchd!
+
+---
 
 ## 📊 CSV Export
 
-Export your cleanup reports:
+Export your cleanup reports for analysis:
 
-- **Manual:** File → Export Logs to CSV
-- **Auto:** Enable in Settings for automatic export after each cleanup
+### Manual Export
+**File → Export Logs to CSV**
 
-Reports include:
-- Timestamp
+### Automatic Export
+Enable in **Settings** for automatic export after each cleanup
+
+### Report Contents
+- Timestamp of cleanup
 - Items cleaned
 - Size before cleaning
-- Categories
+- Category grouping
 
 Perfect for tracking space savings over time!
 
+---
+
 ## 🔧 Requirements
 
-- **macOS** 10.15 or later
+- **macOS** 10.15 (Catalina) or later
 - **Python 3** (pre-installed on macOS)
 - **tkinter** (pre-installed with macOS Python)
 
-No additional dependencies required!
+**No additional dependencies required!**
+
+---
 
 ## 📂 Project Structure
 
@@ -136,77 +230,152 @@ No additional dependencies required!
 JagMac/
 ├── jagmac_v2.py          # Main application (v2.0)
 ├── jagmac.py             # Legacy version (v1.0)
-├── logs/                 # Cleanup logs
+├── logs/                 # Cleanup logs (auto-created)
 │   └── cleanup_*.log
-├── config/               # App configuration
+├── config/               # App configuration (auto-created)
 │   └── config.json
-├── exports/              # CSV exports
+├── exports/              # CSV exports (auto-created)
 │   └── cleanup_report_*.csv
 ├── README.md             # This file
-└── LICENSE               # MIT License
+├── LICENSE               # MIT License
+├── CONTRIBUTING.md       # Contribution guidelines
+├── PUSH_TO_GITHUB.sh     # Safe GitHub push helper
+└── .gitignore           # Git ignore rules
 ```
-
-## 🛡️ Safety
-
-JagMac is designed to be safe:
-
-- ✅ **Confirmation required** before any cleanup
-- ✅ **Never deletes user documents** without explicit selection
-- ✅ **Detailed logging** of all actions
-- ✅ **Selective cleaning** - you choose what to remove
-- ✅ **No sudo required** for most operations
-- ✅ **Caches regenerate** automatically when needed
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-
-- Report bugs
-- Suggest new features
-- Submit pull requests
-- Share cleanup categories ideas
-
-## 📝 Changelog
-
-### v2.0 (Latest)
-- ✨ Added 30+ cleanup categories
-- ✨ CSV export functionality
-- ✨ Scheduled automatic cleanups
-- ✨ Custom theme support (4 themes)
-- ✨ Category filtering
-- ✨ Cleanup history tracking
-- ✨ Auto-export option
-- 🎨 Enhanced UI with better organization
-
-### v1.0
-- 🎉 Initial release
-- 24 cleanup categories
-- Basic GUI
-- Logging support
-
-## 🐛 Known Issues
-
-- Scheduled cleanups require launchd configuration (automated in v2.0)
-- Some system-level cleanups may require admin password
-
-## 📄 License
-
-MIT License - See [LICENSE](LICENSE) file for details.
-
-## 💬 Support
-
-If you encounter any issues or have questions:
-
-1. Check the logs in `~/Documents/JagMac/logs/`
-2. Open an issue on GitHub
-3. Make sure you're running the latest version
-
-## ⭐ Star This Repo!
-
-If you find JagMac useful, please give it a star! It helps others discover this tool.
 
 ---
 
-**Made with ❤️ for the macOS community**
+## 🛡️ Safety Features
+
+JagMac is designed with safety in mind:
+
+- ✅ **Confirmation required** before any cleanup operation
+- ✅ **Never deletes user documents** without explicit selection
+- ✅ **Detailed logging** of all actions with timestamps
+- ✅ **Selective cleaning** - you choose exactly what to remove
+- ✅ **No sudo required** for most operations
+- ✅ **Caches regenerate** automatically when needed
+- ✅ **Open source** - inspect the code yourself
+
+### What JagMac Does NOT Do
+
+- ❌ Does not delete files without confirmation
+- ❌ Does not require admin access for most operations
+- ❌ Does not collect or transmit any user data
+- ❌ Does not install background services without permission
+- ❌ Does not modify system files
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+Ways to contribute:
+- 🐛 Report bugs via [GitHub Issues](https://github.com/jagjourney/jagmac/issues)
+- ✨ Suggest new features
+- 📝 Improve documentation
+- 🔧 Submit pull requests
+- 💡 Share cleanup category ideas
+
+---
+
+## 💖 Support This Project
+
+JagMac is free and open source. If you find it useful, please consider:
+
+- ⭐ **Star this repository** to help others discover it
+- 💰 **Make a donation** at [jagjourney.com/donate](https://jagjourney.com/donate)
+- 📢 **Share** with other Mac users
+- 🐛 **Report issues** to help improve JagMac
+
+Every contribution helps us continue developing great tools!
+
+---
+
+## 📝 Changelog
+
+### v2.0 (Latest - December 2024)
+- ✨ Added 30+ cleanup categories (up from 24)
+- ✨ CSV export functionality
+- ✨ Scheduled automatic cleanups (daily/weekly/monthly)
+- ✨ Custom theme support (4 themes included)
+- ✨ Category filtering system
+- ✨ Cleanup history tracking
+- ✨ Auto-export option
+- ✨ Enhanced menu bar (File, Tools, Help)
+- 🎨 Improved UI with better organization
+- 🎨 Color-coded category groups
+
+### v1.0 (November 2024)
+- 🎉 Initial public release
+- 24 cleanup categories
+- Basic GUI with dark theme
+- Real-time size scanning
+- Detailed logging support
+- Safe confirmation dialogs
+
+---
+
+## 🐛 Known Issues
+
+- Scheduled cleanups require launchd configuration (automatically handled in v2.0)
+- Some system-level cleanups may require admin password
+- Large file scans may take time on slower systems
+
+**Found a bug?** Report it on [GitHub Issues](https://github.com/jagjourney/jagmac/issues)
+
+---
+
+## 📄 License
+
+MIT License
+
+Copyright © 2024 Jag Journey, LLC
+
+See [LICENSE](LICENSE) file for full details.
+
+---
+
+## 💬 Support & Community
+
+### Need Help?
+
+1. **Check the logs:** `~/Documents/JagMac/logs/`
+2. **Read the docs:** You're here! 📖
+3. **Search issues:** [GitHub Issues](https://github.com/jagjourney/jagmac/issues)
+4. **Ask for help:** [Open a new issue](https://github.com/jagjourney/jagmac/issues/new)
+
+### Stay Updated
+
+- 🌐 **Website:** [jagjourney.com](https://www.jagjourney.com)
+- 💻 **GitHub:** [github.com/jagjourney/jagmac](https://github.com/jagjourney/jagmac)
+- 📧 **Contact:** Through GitHub Issues
+
+---
+
+## 🙏 Acknowledgments
+
+- Built with Python and tkinter
+- Inspired by the macOS community's need for better cleanup tools
+- Thanks to all contributors and users
+
+---
+
+## 📋 Disclaimer (Important)
+
+This software is provided "as is" without any warranties. Use at your own risk. Always backup your data. Jag Journey, LLC is not responsible for any data loss or system issues.
+
+**For support:** [GitHub Issues](https://github.com/jagjourney/jagmac/issues)
+
+---
+
+<div align="center">
+
+**Made with ❤️ by [Jag Journey, LLC](https://www.jagjourney.com)**
 
 *Keep your Mac clean and fast!* 🚀
+
+[⭐ Star this repo](https://github.com/jagjourney/jagmac) • [💖 Donate](https://jagjourney.com/donate) • [🐛 Report Issue](https://github.com/jagjourney/jagmac/issues)
+
+</div>

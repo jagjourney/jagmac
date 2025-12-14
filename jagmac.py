@@ -1,7 +1,17 @@
 #!/usr/bin/env python3
 """
-JagMac - Mac Cleanup Tool with GUI
+JagMac v1.0 - Mac Cleanup Tool with GUI
+Copyright (c) 2024 Jag Journey, LLC
+Website: https://www.jagjourney.com
+
 A comprehensive Mac cleanup utility with graphical interface
+
+DISCLAIMER:
+This software is provided "as is" without warranty of any kind.
+Use at your own risk. Always backup your data.
+Jag Journey, LLC is not responsible for any data loss or system damage.
+
+For support: https://github.com/jagjourney/jagmac/issues
 """
 
 import tkinter as tk
