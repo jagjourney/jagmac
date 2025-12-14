@@ -1,0 +1,35 @@
+# JagMac .gitignore
+
+# Logs
+logs/
+*.log
+
+# Config (may contain user-specific settings)
+config/config.json
+
+# Exports
+exports/
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+.cache/
